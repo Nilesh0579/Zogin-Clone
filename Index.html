@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>WEBPAGE CLONE OF ZOGIN</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+        <style>
+/* HEADER:- If we need to change any style we can change here for Header of our webpage8 */            
+            header{
+                width: 99vw;
+                height: 60px;
+                align-items: center;
+                display: flex;
+                justify-content: space-between;
+            }
+           
+            .logo{
+                width:10vw;
+                padding-left: 20px;
+            }
+            .contact{
+                width: 37vw;
+            }
+            #button1{
+                width: 100px;
+                height: 45px;
+                background-color: blue;
+                color: white;
+                font-size: larger;
+                margin-right: 100px;
+            }
+/* BODY:- If we need to change any style we can change here for Body of our webpage8 */
+            body{
+                margin: 0%;
+                background-color: rgba(237, 243, 248, 0.925);;
+            }
+/* SECTION 0:- If we need to change any style we can change here for Section 0 part of our webpage8 */
+            .Section0{
+                border: 3px solid black;
+                width: 98.5vw;
+                height: 100vh;
+                background-image: url(https://png.pngtree.com/thumb_back/fh260/background/20250729/pngtree-woman-in-tree-pose-yoga-at-sunrise-a-field-with-hands-image_17669986.webp);
+                background-size: cover;
+
+            }
+            .navbar2{
+                width: 25vw;
+                height: 30px;
+                font-size: 21px;
+                display: flex;
+                justify-content: space-evenly;
+            }
+
+            .welcome{
+                margin-top: 15%;
+                margin-left: 4%;
+                width: 30vw;
+                height: 500px;
+            }
+            #pre1{
+                font-size: 40px;
+            }
+            #button2{
+                width: 200px;
+                height: 60px;
+                font-size: larger;
+                background-color: rgb(221, 205, 113);
+            }
+/* SECTION 1:- If we need to change any style we can change here for Section 1 part of our webpage8 */
+            .Section1{ 
+                background-color: white;
+                width: 99vw;
+                height: 140vh;
+                display: flex; 
+            }
+            #img1{
+                width: 20vw;
+                margin-top: 40vh;
+            }
+            #img2{
+                width: 25vw;
+                margin-left:30px;
+                margin-top: 20vh;
+            }
+            .image1{
+                width: 100%;
+            }
+            #content{
+                margin-top: 50vh;
+                margin-left: 50px;
+                width: 40vw;
+            }
+            #logo1{
+                margin-top: 30px;
+                margin-left: 50px;
+            }
+            i{
+                font-size: 25px;
+            }
+            p{
+                font-family: Arial, Helvetica, sans-serif;
+
+            }
+            #Button2{
+                width: 250px;
+                height: 60px;
+                font-size:large;
+                background-color: rgb(221, 205, 113);
+            }
+/* SECTION 2:- If we need to change any style we can change here for Section 2 part of our webpage8 */            
+            .Section2{
+                height: 400px;
+                display: flex;
+                justify-content: space-evenly;
+                background-color: rgba(237, 243, 248, 0.925);
+            }
+            #logo2{
+                margin-left: 46%;
+                width: 50px;
+            }
+            #heading3{
+                margin-left: 38%;
+                font-size: xx-large;
+            }
+            .div101{
+                width: 250px;
+                height: 300px;
+                background-color: white;
+                text-align: center;
+            }
+/* SECTION 3:- If we need to change any style we can change here for Section 3 part of our webpage8 */
+            .Section3{
+                border: 3px solid black;
+                height: 70vh;
+                display: flex;
+                background-color: aliceblue;
+            }
+            #heading4{
+                font-size: xx-large;
+
+            }
+            #div101{
+                margin-left: 20px;
+            }
+            #img3{
+                width: 40vw;
+                height: 40vh;
+                margin-top: 10vh;
+                margin-right: 17vw;
+            }
+            .div102{
+                width: 200px;
+                height: 150px;
+                align-items: center;
+                display: flex;
+                justify-content: space-between;
+                margin-left: 20vh;
+                margin-top: 5vw;
+            }
+            #img1_1{
+                width: 100px;
+                height: 100px;
+            }
+            .div103{
+                width: 200px;
+                height: 150px;
+                align-items: center;
+                display: flex;
+                margin-left: 60vh;
+                margin-top: -7.7vw;
+                justify-content: space-between;
+            }
+             #img1_2{
+                width: 100px;
+                height: 100px;
+            }
+            .div104{
+                width: 200px;
+                height: 150px;
+                align-items: center;
+                display: flex;
+                justify-content: space-between;
+                margin-left: 20vh;
+                margin-top: 5vw;
+            }
+             #img1_3{
+                width: 100px;
+                height: 100px;
+            }
+            .div105{
+                width: 200px;
+                height: 150px;
+                align-items: center;
+                display: flex;
+                justify-content: space-between;
+                margin-left: 60vh;
+                margin-top: -7.7vw;
+            }
+             #img1_4{
+                width: 100px;
+                height: 100px;
+            }
+/* SECTION 4:- If we need to change any style we can change here for Section 4 part of our webpage8 */
+            .Section4{
+                border: 1px solid black;
+                background-color: white;
+                text-align: center;
+                height: 75vh;
+            }
+            h3{
+                font-size: xx-large;
+            }
+            .Courses{
+                display: flex;
+                justify-content: space-evenly;
+            }
+            .courses1{
+                width: 400px;
+                height: 400px;
+                text-align: center;
+                margin-top: 50px;
+                background-color: aliceblue;
+            }
+            switch{
+                background-color: rgb(221, 205, 113);
+                width: 200px;
+                height: 80px;
+                border: 1px solid black;
+            }
+/* SECTION 5:- If we need to change any style we can change here for Section 5 part of our webpage8 */
+            .Section5{
+                border: 2px solid black;
+                text-align: center;
+            }
+/* SECTION 6:- If we need to change any style we can change here for Section 6 part of our webpage8 */
+            .Section6{
+                border: 1px solid black;
+                background-color: white;
+                text-align: center;
+            }
+            #Instructors{
+                display: flex;
+                justify-content: space-evenly;
+                margin-top: 50px;
+            }
+            .Instructor{
+                width: 400px;
+                height: 500px;
+            }
+            .image2{
+                width: 400px;
+                height: 400px;
+            }
+/* SECTION 7:- If we need to change any style we can change here for Section 7 part of our webpage8 */
+            .Section7{
+                border: 1px solid black;
+                width: 99.1vw;
+                background-color: rgb(6, 215, 252);
+                color: white;
+                text-align: center;
+            }
+            #logo3{
+                padding-top: 50px;
+            }
+            form{
+                margin-left: 300px;
+                margin-top: 50px;
+
+                width: 1300px;
+                height: 400px;
+                justify-content: space-between;
+            }
+            input{
+                margin-top: 50px;
+                width: 450px;
+                height: 40px;
+                color: black;
+                background-color: rgb(197, 187, 187);
+            }
+            select{
+                color: black;
+                background-color:rgb(197, 187, 187);
+                width: 450px;
+                height: 45px;
+            }
+            textarea{
+                color: black;
+                background-color: rgb(197, 187, 187);
+                width: 800px;
+                height: 150px;
+            }
+/* SECTION 8:- If we need to change any style we can change here for Section 8 part of our webpage8 */
+            .Section8{
+                border: 2px solid black;
+                width: 99vw;
+                height: 40vh;
+            }
+            .Div106{
+                margin: 120px;
+                width: 90%;
+                height: 90%;
+                text-align: center;
+                opacity: 0;
+                position: absolute;
+                top: 705vh;
+                left: 0vh;
+                
+            }
+            .class101{
+                font-size: 100px;
+            }
+            #div102{
+                transition:all 0s ease-in-out ;
+            }
+            .Section8:hover #div102{
+                transition-delay: 0s;
+                opacity: 01;
+            }
+            #div103{
+                transition:all 3s ease-in-out ;
+            }
+            .Section8:hover #div103{
+                transition-delay: 3s;
+                opacity: 1;
+            }
+            #div104{
+                transition:all 3s ease-in-out ;  
+            }
+            .Section8:hover #div104{
+                transition-delay: 6s;
+                opacity: 1;
+            }
+            #div105{
+                transition:all 3s ease-in-out ;
+            }
+            .Section8:hover #div105{
+                transition-delay: 9s;
+                opacity: 1;
+            }
+/* FOOTER:- If we need to change any style we can change here for footer part of our webpage*/
+            footer{
+                border: 2px solid black;
+                background-color: dodgerblue;
+                color: white;
+                width: 99vw;
+                height: 51vh;
+            }
+            #footer_1{
+                height: 37vh;
+                padding-top: 15px;
+                display: flex;
+                justify-content: space-between;
+            }
+            #f_div1{
+                padding-left: 20px;
+            }
+            #f_div4{
+                padding-right: 25px;
+            }
+            #footer_2{
+                align-items: center;
+                display: flex;
+                justify-content: space-between;
+            }
+            #logo_4{
+                padding-left: 20px;
+                width: 200px;
+                height: 70px;
+            }
+            #f_div2_1{
+                padding-right: 25px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+<!-- If you need any change in the content of Header in our webpage we need to change here -->
+                <div class="logo">
+                    <img src="https://zogin.netlify.app/img/logo.png" alt="logo">
+                </div>
+                <div class="contact">
+                    <h4>CALL US: + 1 800-567-8990 * WRITE US:zogin.COM * OPENING TIMES: MON - FRI: 10:00 - 18:00</h4>
+                </div>
+                <div class="button">
+                    <button id="button1">JoinUs</button>
+                </div>
+
+        </header>
+        <main>
+<!-- If you need any change in the content of Main part in our webpage we need to change here INSIDE THE MAIN PART THERE ARE TOTAL 0-8 SECTION -->   
+
+            <div class="Section0"> 
+<!--SECTION 0 START FROM HERE:- -->                  
+                <div class="navbar2">
+                <a>Home</a>
+                <a>About</a>
+                <a>Classes</a>
+                <a>Page</a>
+                <a>Blog</a>
+                <a>Contact</a>
+            </div>
+
+            <div class="welcome">
+                <h3>Welcome to Zogin</h3>
+                <pre id="pre1">"Inhale Possibilities, Exhale Stress"</pre>
+                <button id="button2">Discover More</button>
+            </div>
+            </div> 
+            <div class="Section1"> 
+<!--SECTION 1 START FROM HERE:- -->                   
+                <div id="img1" >
+                    <img src="https://cdn.yogajournal.com/wp-content/uploads/2021/11/Standing-Forward-Bend_Andrew-Clark_1.jpg?crop=1:1&width=700" class="image1" alt="">
+                </div>
+                <div id="img2">
+                    <img src="https://cdn.yogajournal.com/wp-content/uploads/2007/08/Half-Lord-of-the-Fishes-Mod-1_Andrew-Clark_1.jpg?crop=1:1&width=700" class="image1" alt="">
+                    <br>
+                    <img src="https://cdn.yogajournal.com/wp-content/uploads/2021/09/Bow-Pose_Andrew-Clark_1.jpg?crop=1:1&width=700" class="image1" alt="">
+                </div>
+
+                <div id="content">
+                    <img src="https://zogin.netlify.app/img/icon.png" id="logo1" alt="">
+                    <h3>Welcome to Zogin</h3>
+                    <i>"Inhale Possibilities, Exhale Stress"</i>
+                    <p>We are offering internationally certified 200 Hour Yoga Teacher Training in Rishikesh and 300 hour yoga teacher training in Rishikesh, India - Join us to have such life-transforming experience in The world capital of Yoga in Rishikesh.
+                        <br><br>
+                    Zogin is a great place for those who are in search of the ancient practice and true essence of yoga, meditation, health, peace and learning the art of creating a class to teach safely. We are passionate about adjustments and mainly focus on the alignment of the asanas.</p>
+                    <button id="Button2">More About Us</button>    
+                </div>
+            </div>
+          
+            <img src="https://zogin.netlify.app/img/icon.png" id="logo2" alt="">
+            <h4 id="heading3">Enjoy All Aspects Of Yoga</h4>
+
+            <div class="Section2">
+<!--SECTION 2 START FROM HERE:- -->   
+                <div class="div101">
+                    <img src="https://zogin.netlify.app/img/services/services-1.png" alt="">
+                    <h5>Asana</h5>
+                    <p>Grab the opportunity to deepen your own yoga practice, relax, restore and experience india!</p>
+                </div>
+                <div class="div101">
+                    <img src="https://zogin.netlify.app/img/services/services-2.png" alt="">
+                    <h5>Meditation</h5>
+                    <p>Grab the opportunity to deepen your own yoga practice, relax, restore and experience india!</p>
+                </div>
+                <div class="div101">
+                    <img src="https://zogin.netlify.app/img/services/services-3.png" alt="">
+                    <h5>Mudra</h5>
+                    <p>Grab the opportunity to deepen your own yoga practice, relax, restore and experience india!</p>
+                </div>
+                <div class="div101">
+                    <img src="https://zogin.netlify.app/img/services/services-4.png" alt="">
+                    <h5>Bhandas</h5>
+                    <p>Grab the opportunity to deepen your own yoga practice, relax, restore and experience india!</p>
+                </div>
+                <div class="div101">
+                    <img src="https://zogin.netlify.app/img/services/services-5.png" alt="">
+                    <h5>Philosophy</h5>
+                    <p>Grab the opportunity to deepen your own yoga practice, relax, restore and experience india!</p>
+                </div>
+                <div class="div101">
+                    <img src="https://zogin.netlify.app/img/services/services-6.png" alt="">
+                    <h5>Pranayaam</h5>
+                    <p>Grab the opportunity to deepen your own yoga practice, relax, restore and experience india!</p>
+                </div>
+            </div>
+
+            <div class="Section3">
+<!--SECTION 3 START FROM HERE:- -->                 
+                <div id="div101">
+                    <h5 id="heading4">Why To Join Us</h5>
+                    <p >We are offering internationally certified 200 Hour Yoga Teacher Training in Rishikesh and 300 hour yoga teacher training in Rishikesh, India - Join us to have such life-transforming experience in The world capital of Yoga in Rishikesh</p>
+                    <div class="div102">
+                        <img src="https://zogin.netlify.app/img/chooseus/choose-1.png" id="img1_1" alt="">
+                        2000+
+                        Students
+                    </div>
+                    <div class="div103">
+                        <img src="https://zogin.netlify.app/img/chooseus/choose-2.png" id="img1_2" alt="">
+                        45+
+                        Branches
+                    </div>
+                    <div class="div104">
+                        <img src="https://zogin.netlify.app/img/chooseus/choose-3.png" id="img1_3" alt="">
+                        15+
+                        years of Experience
+                    </div>
+                    <div class="div105">
+                        <img src="https://zogin.netlify.app/img/chooseus/choose-4.png" id="img1_4" alt="">
+                        200+
+                        Expert Staf
+                    </div>
+                </div>
+                <div id="img3">
+                    <img src="https://zogin.netlify.app/img/chooseus/choose-pic.jpg" alt="">
+                </div>
+            </div>
+
+            <div class="Section4">
+<!--SECTION 4 START FROM HERE:- --> 
+                <h3>Upcoming Courses</h3>
+                <p>The trainings are multi-style and you will learn and practice Hatha Vinyasa (flow)
+                and Yin Yoga.</p>
+
+                <div class="Courses">
+                    <div class="courses1">
+                    <img src="https://zogin.netlify.app/img/classes/classes-1.jpg" alt="">
+                    <p>15 Days | Start on 15th Every Month</p>
+                    <h3>100 Hour Yoga Course Rishikesh</h3>
+                    <p><b>Jordan Lawson</b>-Yoga Teacher</p>
+                    <switch>Join Now</switch>
+                </div>
+                <div class="courses1">
+                    <img src="https://zogin.netlify.app/img/classes/classes-2.jpg" alt="">
+                    <p>15 Days | Start on 15th Every Month</p>
+                    <h3>100 Hour Yoga Course Rishikesh</h3>
+                    <p><b>Jordan Lawson</b>-Yoga Teacher</p>
+                    <switch>Join Now</switch>
+                </div>
+                <div class="courses1">
+                    <img src="https://zogin.netlify.app/img/classes/classes-3.jpg" alt="">
+                    <p>15 Days | Start on 15th Every Month</p>
+                    <h3>100 Hour Yoga Course Rishikesh</h3>
+                    <p><b>Jordan Lawson</b>-Yoga Teacher</p>
+                    <switch>Join Now</switch>
+                </div>    
+                </div>
+            </div>
+
+            <div class="Section5">
+<!--SECTION 5 START FROM HERE:- --> 
+                <h3>Our Gallery</h3>
+                <p>This is the beautiful yogi and yoginis that have shared their journey and growth with
+us. Take a look!</p>
+
+                <div>
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-1.jpg" alt="">
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-2.jpg" alt="">
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-3.jpg" alt="">
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-4.jpg" alt="">
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-8.jpg" alt="">
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-7.jpg" alt="">
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-6.jpg" alt="">
+                    <img src="https://zogin.netlify.app/img/gallery/gallery-5.jpg" alt="">
+                </div>    
+            </div>
+
+            <div class="Section6">
+<!--SECTION 6 START FROM HERE:- --> 
+                <h3>Meet Our Instructors</h3>
+                <p>Our Indian and western teachers are highly qualified and will be happy to share this
+spiritual journey with you.</p>
+
+                <div id="Instructors">
+                    <div class="Instructor">
+                        <img src="https://zogin.netlify.app/img/instructor/instructor-4.jpg" class="image2" alt="">
+                        <h4>Emily Walker</h4>
+                        <p>Yoga Trainer</p>
+                    </div>
+                    <div class="Instructor">
+                        <img src="https://zogin.netlify.app/img/instructor/instructor-3.jpg" class="image2" alt="">
+                        <h4>Melissa Smith</h4>
+                        <p>Yoga Trainer</p>
+                    </div>
+                    <div class="Instructor">
+                        <img src="https://zogin.netlify.app/img/instructor/instructor-2.jpg" class="image2" alt="">
+                        <h4>Rebecca James</h4>
+                        <p>Yoga Trainer</p>
+                    </div>
+                    <div class="Instructor">
+                        <img src="https://zogin.netlify.app/img/instructor/instructor-1.jpg" class="image2" alt="">
+                        <h4>Emma Hale</h4>
+                        <p>Yoga Trainer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="Section7">
+<!--SECTION 7 START FROM HERE:- --> 
+                <div id="logo3">
+                    <img src="https://zogin.netlify.app/img/icon-white.png" alt="">
+                    <h3>Make An Appointment</h3>      
+                </div>
+                <form>
+                    <input type="text" placeholder="Name">
+                    <input type="email" placeholder="E-mail id"><br>
+                    <input type="number" id="input2" placeholder="Phone Number">
+                    <select>
+                        <option>Select Your Level</option>
+                        <option>Level 1</option>
+                        <option>Level 2</option>
+                        <option>Level 3</option>
+                        <option>Level 4</option>
+                    </select>
+                    <br><br>
+                    <textarea placeholder="Type your Message Here"></textarea>
+                </form>
+            </div>
+
+            <div class="Section8">
+<!--SECTION 8 START FROM HERE:- --> 
+                <div id="div102" class="Div106">
+                    <b class="class101">"</b>
+                    <p>This is my First time completing a 200 hr TTC from Zogin and I loved the experiences even more than the first time that I had done in 2015.</p><br>
+                    <img src="https://zogin.netlify.app/img/testimonial/testimonial-1.png" alt=""><br>
+                    <p><b>Jordan Lawson </b>- Yoga Teacher</p>
+                </div>
+                <div class="Div106" id="div103">
+                    <b class="class101">"</b>
+                    <p>This is my Second time completing a 200 hr TTC from Zogin and I loved the experiences even more than the first time that I had done in 2015.</p>
+                    <img src="https://zogin.netlify.app/img/testimonial/testimonial-1.png" alt="">
+                    <p><b>Jordan Lawson </b>- Yoga Teacher</p>
+                </div>
+                <div class="Div106" id="div104">
+                    <b class="class101">"</b>
+                    <p>This is my Third time completing a 200 hr TTC from Zogin and I loved the experiences even more than the first time that I had done in 2015.</p>
+                    <img src="https://zogin.netlify.app/img/testimonial/testimonial-1.png" alt="">
+                    <p><b>Jordan Lawson </b>- Yoga Teacher</p>
+                </div>
+                <div class="Div106" id="div105">
+                    <b class="class101">"</b>
+                    <p>This is my Fourth time completing a 200 hr TTC from Zogin and I loved the experiences even more than the first time that I had done in 2015.</p>
+                    <img src="https://zogin.netlify.app/img/testimonial/testimonial-1.png" alt="">
+                    <p><b>Jordan Lawson </b>- Yoga Teacher</p>
+                </div>
+                
+            </div>
+
+        </main>
+
+<!-- If we need any change in content of footer part of our webpage we need to change here  THERE ARE TWO FOOTER PART IN OUR WEBPAGE -->
+        <footer>
+            <div id="footer_1">
+<!--FOOTER_1 START FROM HERE:- -->                 
+                <div id="f_div1">
+                    <img src="https://zogin.netlify.app/img/footer-logo.png" alt=""> <br><br>
+                    <i class="fa-solid fa-clock"></i>Mon - Fri: 6:30am - 07:45pm <br><br>
+                    <i class="fa-solid fa-clock"></i>Sat - Sun: 8:30am - 05:45pm <br>
+                    <input type="email" placeholder="Your E-mail"><br>
+                </div>
+                <div id="f_div2">
+                    <h4>Inspiration</h4>
+                    Online Pilates <br><br>
+                    Yoga for beginners <br><br>
+                    Online Pilates <br><br>
+                    Online Yoga <br><br>
+                    Conditioning 
+                </div>
+                <div id="f_div3">
+                    <h4>About Us</h4>
+                    Our Vision <br><br>
+                    Our Mission <br><br>
+                    Meet the Team <br><br>
+                    Introduce <br><br>
+                    Customer Service 
+                </div>
+                <div id="f_div4">
+                    <h4>Contact Us</h4> 
+                    <i class="fa-solid fa-phone"></i>(+234) 9074498191 <br><br>
+                    <i class="fa-regular fa-envelope"></i>Igbinosaiwinosa01@gmail.com <br><br>
+                    <i class="fa-solid fa-location-dot"></i>828 Granville Lights Suite 466 
+                </div>
+            </div><hr>
+            <div id="footer_2">
+<!--FOOTER_2 START FROM HERE:- --> 
+                <div>
+                    <img src="https://zogin.netlify.app/img/logowh.png" id="logo_4" alt="">
+                </div>
+                <div id="f_div2_1">
+                    © coded by Osas dev, design from colorlib
+                </div>
+            </div>
+        </footer>
+    </body>
+</html>
